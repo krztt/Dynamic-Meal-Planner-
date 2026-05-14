@@ -1,0 +1,52 @@
+/* Import Google Fonts */
+@import url('https://fonts.googleapis.com/css2?family=Lato:wght@400;700&family=Playfair+Display:ital,wght@0,600;1,600&display=swap');
+
+body {
+    background-color: #fdfbf7; /* Warm cream background */
+    font-family: 'Lato', sans-serif;
+    color: #2d2a26;
+}
+
+h1, h2, h3, h4, h5 {
+    font-family: 'Playfair Display', serif;
+    color: #c13a3a; /* Tomato Red */
+}
+
+/* Card Styling (Making them look like menu cards) */
+.card {
+    border: none;
+    border-top: 4px solid #6b8e23; /* Olive green top border */
+    border-radius: 8px;
+    box-shadow: 0 4px 15px rgba(0,0,0,0.05);
+    background-color: #ffffff;
+}
+
+/* Custom Buttons */
+.btn-primary {
+    background-color: #c13a3a;
+    border-color: #c13a3a;
+    font-weight: bold;
+    letter-spacing: 1px;
+}
+
+.btn-primary:hover {
+    background-color: #a02d2d;
+    border-color: #a02d2d;
+}
+
+.btn-outline-secondary {
+    color: #6b8e23;
+    border-color: #6b8e23;
+}
+
+.btn-outline-secondary:hover {
+    background-color: #6b8e23;
+    color: white;
+}
+
+/* Terminal/Math display area */
+.data-box {
+    background-color: #2d2a26 !important;
+    border-left: 4px solid #c13a3a;
+    font-family: 'Courier New', Courier, monospace;
+}
